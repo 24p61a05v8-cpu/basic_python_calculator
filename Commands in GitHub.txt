@@ -1,0 +1,9 @@
+Commands in GitHub:
+1.git init
+2.git status
+3.git push
+4.git merge
+5.git commit
+6.git branch
+7.git push
+8.git add
